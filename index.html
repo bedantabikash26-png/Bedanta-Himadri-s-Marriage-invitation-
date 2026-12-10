@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4b1726">
+<title>শুভ বিবাহ | Bedanta & Himadri</title>
+<style>
+:root{--wine:#4b1726;--wine2:#6a2638;--gold:#d9b56f;--cream:#fff8ec;--ink:#35252a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Noto Serif Bengali",serif}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px 18px;background:linear-gradient(180deg,rgba(39,8,19,.56),rgba(39,8,19,.86)),url('assets/couple.jpg') center 38%/cover fixed;color:#fff}
+.hero-inner{max-width:760px;width:100%;padding:34px 20px;border:1px solid rgba(231,199,135,.75);background:rgba(53,14,28,.38);backdrop-filter:blur(3px)}
+.kicker{letter-spacing:3px;color:#f1d99e;font-size:.85rem}.assamese{font-size:clamp(2rem,7vw,4rem);color:#f5d99d;margin:14px 0 8px}
+.names{font-size:clamp(1.8rem,6vw,3.3rem);line-height:1.25;margin:8px 0}.amp{color:var(--gold)}.date{font-size:1.12rem;letter-spacing:2px;margin:18px 0}
+button,.btn{border:1px solid var(--gold);background:var(--wine);color:#fff5df;padding:11px 18px;border-radius:30px;text-decoration:none;cursor:pointer;font:inherit;margin:5px}
+nav{position:sticky;top:0;z-index:5;background:var(--wine);display:flex;justify-content:center;flex-wrap:wrap;padding:9px;gap:4px}nav a{color:#fff1d4;text-decoration:none;padding:9px 12px;font-size:.92rem}
+section{padding:58px 18px;max-width:980px;margin:auto;text-align:center}.eyebrow{color:#986d35;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+h2{font-size:clamp(1.7rem,5vw,2.5rem);color:var(--wine);margin:8px 0 22px}.ornament{color:#b18a4d;font-size:1.5rem;margin:10px}
+.card{background:#fffdf8;border:1px solid #ead9b9;padding:24px;margin:14px auto;max-width:680px;box-shadow:0 8px 25px #4b172610}
+.event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.event{background:#fffdf8;border:1px solid #ead9b9;padding:22px}
+.event h3{color:var(--wine);margin:6px}.event .day{font-size:1.4rem;color:#9a713a}
+.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.unit{background:var(--wine);color:#fff1d4;padding:13px 16px;min-width:75px}.unit strong{display:block;font-size:1.7rem;color:#f1d99e}
+.photo{width:min(100%,650px);max-height:720px;object-fit:cover;border:7px solid white;box-shadow:0 8px 28px #4b172622}
+footer{background:var(--wine);color:#f6dfb1;text-align:center;padding:32px 16px}
+.small{font-size:.92rem;line-height:1.7}.maplink{display:inline-block;margin-top:12px;color:var(--wine);font-weight:bold}
+@media(max-width:600px){.hero{background-attachment:scroll}.hero-inner{padding:26px 12px}nav a{font-size:.82rem;padding:8px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="kicker">A CELEBRATION OF LOVE · প্ৰেমৰ এক নতুন অধ্যায়</div>
+  <div class="assamese">শুভ বিবাহ</div>
+  <div class="names">Dr. Bedanta Bikash Chutia<br><span class="amp">♥</span><br>Himadri Changmai</div>
+  <p class="date">11 · 02 · 2027</p>
+  <p>With the blessings of our families, we invite you to celebrate our wedding.</p>
+  <p>পৰিয়ালবৰ্গৰ আশীৰ্বাদ আৰু মৰমেৰে আমাৰ বিবাহ অনুষ্ঠানলৈ আপোনাক সাদৰে নিমন্ত্ৰণ জনালোঁ।</p>
+  <a class="btn" href="#events">Explore Invitation · নিমন্ত্ৰণ চাওক</a>
+ </div>
+</header>
+<nav>
+ <a href="#story">Our Moments</a><a href="#events">Events</a><a href="#venue">Venue</a><a href="#gallery">Gallery</a>
+</nav>
+<section id="story">
+ <div class="eyebrow">Two hearts, one journey</div><h2>একেলগে নতুন যাত্ৰা</h2>
+ <div class="ornament">❧ ✦ ❧</div>
+ <p class="small">A new chapter begins, and your presence will make our celebration even more special.<br>জীৱনৰ এই নতুন অধ্যায়ত আপোনাৰ উপস্থিতিয়ে আমাৰ আনন্দ দুগুণ কৰিব।</p>
+ <div id="countdown" class="countdown" aria-live="polite"></div>
+ <p class="small">Countdown to our wedding · বিবাহলৈ বাকী</p>
+</section>
+<section id="events">
+ <div class="eyebrow">Save the dates</div><h2>Wedding Celebrations · বিবাহৰ অনুষ্ঠান</h2>
+ <div class="event-grid">
+  <div class="event"><div class="day">10 February 2027</div><h3>Jurun · জোৰোণ</h3><p>Wednesday</p></div>
+  <div class="event"><div class="day">11 February 2027</div><h3>Wedding Ceremony · বিবাহ</h3><p>Thursday · At our home</p></div>
+  <div class="event"><div class="day">14 February 2027</div><h3>Reception · অভ্যৰ্থনা</h3><p>Sunday · Dhanada Bibah Bhawan, Jorhat</p></div>
+ </div>
+</section>
+<section id="venue">
+ <div class="eyebrow">Join us</div><h2>Venue · অনুষ্ঠানস্থলী</h2>
+ <div class="card">
+  <h3>Wedding Ceremony · বিবাহ অনুষ্ঠান</h3>
+  <p>Tarajan Sonari Gaon, Path No. 1<br>Jorhat, Assam</p>
+  <a class="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tarajan+Sonari+Gaon+Path+No+1+Jorhat+Assam">Open wedding location in Google Maps ↗</a>
+ </div>
+ <div class="card">
+  <h3>Reception · অভ্যৰ্থনা</h3>
+  <p>Dhanada Bibah Bhawan, Jorhat, Assam</p>
+  <a class="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dhanada+Bibah+Bhawan+Jorhat+Assam">Open reception location in Google Maps ↗</a>
+ </div>
+</section>
+<section id="gallery">
+ <div class="eyebrow">Our favourite moment</div><h2>Memories · স্মৃতি</h2>
+ <img class="photo" src="assets/couple.jpg" alt="Bedanta and Himadri together">
+</section>
+<section>
+ <div class="card">
+  <div class="assamese">আপোনাৰ উপস্থিতি আমাৰ বাবে আশীৰ্বাদস্বৰূপ</div>
+  <h2>We look forward to celebrating with you!</h2>
+  <p>সাদৰেৰে অপেক্ষাত — বেদান্ত আৰু হিমাদ্ৰী</p>
+ </div>
+</section>
+<footer><div class="assamese">বেদান্ত ♥ হিমাদ্ৰী</div><p>11 February 2027 · Jorhat, Assam</p><p class="small">Made with love · মৰমেৰে</p></footer>
+<script>
+const target=new Date('2027-02-11T10:00:00+05:30').getTime();
+function tick(){const d=target-Date.now();const el=document.getElementById('countdown');if(d<=0){el.innerHTML='<div class="unit"><strong>♥</strong>Today is the day!</div>';return}
+const vals=[['Days',Math.floor(d/86400000)],['Hours',Math.floor(d%86400000/3600000)],['Minutes',Math.floor(d%3600000/60000)],['Seconds',Math.floor(d%60000/1000)]];
+el.innerHTML=vals.map(v=>`<div class="unit"><strong>${v[1]}</strong>${v[0]}</div>`).join('')}
+tick();setInterval(tick,1000);
+</script>
+</body></html>
